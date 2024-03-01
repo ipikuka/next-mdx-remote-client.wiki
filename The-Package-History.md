@@ -1,4 +1,4 @@
-# Welcome to the next-mdx-remote-client wiki!
+# The history of the `next-mdx-remote-client`
 
 I started to create this package in line with the mindset of the `@mdx-js/mdx` in early 2024 **considering the [next-mdx-remote](https://www.npmjs.com/package/next-mdx-remote) has not been updated for a long time (8-10 months).**
 
